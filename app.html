@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple multiple-choice quiz application." />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <main class="quiz-app">
+      <header class="quiz-info">
+        <p class="category">Category: <strong>HTML</strong></p>
+        <p class="count">Questions Count: <strong class="countnumber"></strong></p>
+      </header>
+
+      <section class="quiz-content" aria-live="polite">
+        <div class="quiz-area"></div>
+        <div class="answers-area" role="radiogroup" aria-label="Answer choices"></div>
+        <div class="navigation-controls">
+          <button class="navigation-button previous-button" type="button">Previous Question</button>
+          <button class="navigation-button next-button" type="button">Next Question</button>
+          <button class="finish-button" type="button">Submit Exam</button>
+        </div>
+      </section>
+
+      <footer class="quiz-footer">
+        <div class="bullets" aria-label="Quiz progress">
+          <div class="spans"></div>
+          <div class="countdown" aria-live="assertive"></div>
+        </div>
+      </footer>
+
+      <section class="results" aria-live="polite" hidden></section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
